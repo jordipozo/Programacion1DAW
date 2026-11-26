@@ -166,8 +166,11 @@ public class Coche extends Vehiculo {
 
 El constructor de `Coche` no llama a `super(...)`. Como `Vehiculo` solo tiene `Vehiculo(String)`, el compilador no encuentra un `super()` sin argumentos y falla. La solución:
 
-```
-public Coche(String marca, int puertas) {    super(marca);    this.puertas = puertas;}
+```java
+public Coche(String marca, int puertas) {    
+	super(marca);    
+	this.puertas = puertas;
+}
 ```
 
 **Ejercicio: ¿qué imprime con herencia encadenada y super?**

@@ -198,7 +198,9 @@ public class Test {
 🔄 Solución
 
 ```
-Hola desde BHola desde CHola desde C
+Hola desde B
+Hola desde C
+Hola desde C
 ```
 
 Solo importa el tipo real del objeto (`B`, `C`, `C`). El tipo de la referencia (`A`, `A`, `B`) no decide nada en runtime.
