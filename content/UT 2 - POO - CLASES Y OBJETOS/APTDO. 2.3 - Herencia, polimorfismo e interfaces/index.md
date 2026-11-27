@@ -15,4 +15,4 @@ description: Herencia, super, @Override, protected, jerarquías y polimorfismo.
 - [[06 - La clase Object. El tatarabuelo]]
 - [[07 - Clases abstractas]]
 - [[08 - Interfaces. El contrato]]
-- [[09 - Ejercicios. Herencia , polimorfismo e interfaces]]
+- [[09 - Ejercicios. Herencia , polimorfismo e interfaces.(I)]]

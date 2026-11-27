@@ -1,5 +1,5 @@
 ---
-title: 05 - Ejercicios. Herencia y polimorfismo
+title: 09 - Ejercicios. Herencia y polimorfismo
 description: 10 ejercicios para practicar herencia, super/@Override, protected/jerarquías y polimorfismo.
 ---
 
